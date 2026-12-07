@@ -21,6 +21,14 @@ Additional capabilities include print-friendly bills & prescriptions, PDF export
 
 ---
 
+## Screenshots
+
+The login page (role-based redirection happens after sign-in):
+
+![MediCare login page](docs/screenshots/login.png)
+
+---
+
 ## Tech Stack
 
 - **Framework:** Angular 14
