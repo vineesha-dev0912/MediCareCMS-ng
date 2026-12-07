@@ -2,7 +2,7 @@
 
 A web-based Hospital / Clinic Management System frontend built with **Angular 14**. The application provides role-based portals for an end-to-end clinic workflow — appointments, consultations, lab tests, pharmacy, billing and administration.
 
-> Repository: [vineesha-dev/medicare-management-ui](https://github.com/vineesha-dev/medicare-management-ui)
+> Repository: [vineesha-dev0912/MediCareCMS-ng](https://github.com/vineesha-dev0912/MediCareCMS-ng)
 
 ---
 
@@ -77,8 +77,8 @@ src/
 
 ```bash
 # Clone the repository
-git clone https://github.com/vineesha-dev/medicare-management-ui.git
-cd medicare-management-ui
+git clone https://github.com/vineesha-dev0912/MediCareCMS-ng.git
+cd MediCareCMS-ng
 
 # Install dependencies
 npm install
