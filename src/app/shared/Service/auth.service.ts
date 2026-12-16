@@ -20,9 +20,11 @@ export class AuthService {
     private router: Router) { }
     //login 
     public loginVerify(user: users): Observable<any>{
-      return this.httpClient.get<users>(environment.apiUrl + '/Logins/' + user.userName + '/' + user.password
-
-      );
+      // POST with a body: the password must not travel in the URL
+      return this.httpClient.post<users>(environment.apiUrl + '/Logins', {
+        username: user.userName,
+        password: user.password
+      });
     }
 
     //logout

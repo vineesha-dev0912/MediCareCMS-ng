@@ -42,20 +42,21 @@ export class LoginComponent implements OnInit {
 
     if (this.loginForm?.valid) {
       this.errorMessage = '';
-      console.log("fghjkjhgfdf",this.loginForm.value);
 
       this.authService.loginVerify(this.loginForm.value).subscribe(
         (response) => {
-          console.log(response);
           if (response == null) {
             this.errorMessage = "Invalid user name and password";
+            return;
           }
 
           localStorage.setItem("USER_NAME", response.uName);
           localStorage.setItem("ACCESS_ROLE", response.roleId.toString());
           localStorage.setItem("JWT_TOKEN", response.token);
-          localStorage.setItem("DOC_ID", response.doctorId);
-          localStorage.setItem("PHARMACIST_ID", response.pharmacistId);
+          localStorage.removeItem("DOC_ID");
+          localStorage.removeItem("PHARMACIST_ID");
+          if (response.doctorId != null) localStorage.setItem("DOC_ID", response.doctorId);
+          if (response.pharmacistId != null) localStorage.setItem("PHARMACIST_ID", response.pharmacistId);
 
           if (response.roleId == 1) {
             console.log("Admin Login");
